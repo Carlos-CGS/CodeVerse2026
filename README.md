@@ -6,7 +6,7 @@
 
 <p align="center">
 	<a href="https://github.com/Carlos-CGS/CodeVerse2026"><img src="https://img.shields.io/github/stars/Carlos-CGS/CodeVerse2026?style=flat-square" alt="GitHub stars"></a>
-	<img src="https://img.shields.io/badge/Artigos%20Publicados-22-blueviolet?style=flat-square" alt="Artigos Publicados">
+	<img src="https://img.shields.io/badge/Artigos%20Publicados-28-blueviolet?style=flat-square" alt="Artigos Publicados">
 	<img src="https://img.shields.io/badge/Licença-MIT-green?style=flat-square" alt="Licença">
 </p>
 
@@ -90,7 +90,7 @@ A tabela abaixo será atualizada conforme novos artigos forem publicados.
 | 30/11/2026 | 🎓O diploma chegou! Minha jornada na UNIVESP entre desafios, renúncias e conquistas 🚀 | [POST](https://www.linkedin.com/feed/update/urn:li:activity:7530570998258147330/) | <img src="./capas/capa24.png" width="100" height="60"/> | [🔗 Link do Artigo 24](https://www.linkedin.com/pulse/o-diploma-chegou-minha-jornada-na-univesp-entre-desafios-cgs-jbvlf/?trackingId=qaZ9TB0ISAiMTt%2BXMXQ%2Bqw%3D%3D) |
 | 07/12/2026 | GTA VI: 13 anos de espera, bilhões em vendas e as lições por trás de um dos maiores lançamentos da história 🎮🚀 | [POST]() | <img src="./capas/capa25.png" width="100" height="60"/> | [🔗 Link do Artigo 25](https://www.linkedin.com/pulse/gta-vi-13-anos-de-espera-bilhões-em-vendas-e-lições-por-cgs-r6maf/?trackingId=TeBAhoqsRmqi%2BbAmuL8HCQ%3D%3D) |
 | 14/12/2026 | 🚀 O profissional que vale por um departamento inteiro: a ascensão do HI-C na era da Inteligência Artificial | [POST]() | <img src="./capas/capa26.png" width="100" height="60"/> | [🔗 Link do Artigo 26](https://www.linkedin.com/pulse/o-profissional-que-vale-por-um-departamento-inteiro-ascensão-cgs-q86lf/?trackingId=5AqGKmBkRh6ZO2NH9WYwag%3D%3D) |
-| 21/12/2026 | CODEVERSE 2026 | [POST]() |  <img src="./capas/capa27.png" width="100" height="60"/> | [🔗 Link do Artigo 27]() |
+| 21/12/2026 | 🚀 CodeVerse.edu: de um projeto pessoal a um propósito para 2027 | [VIDEO](https://www.linkedin.com/posts/carlos-cgs_codeverse2026-carloscgs-codeverseedu-ugcPost-7540510774813782017-o7zQ/) |  <img src="./capas/capa27.png" width="100" height="60"/> | [🔗 Link do Artigo 27](https://www.linkedin.com/pulse/codeverseedu-de-um-projeto-pessoal-propósito-para-2027-cgs-gec1f/) |
 | 28/12/2026 | CODEVERSE 2026 | [POST]() |  <img src="./capas/capa28.png" width="100" height="60"/> | [🔗 Link do Artigo 28]() |
 
 ## 🧑‍💻 Para quem é este projeto?
