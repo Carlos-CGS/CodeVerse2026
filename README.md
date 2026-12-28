@@ -91,7 +91,7 @@ A tabela abaixo será atualizada conforme novos artigos forem publicados.
 | 07/12/2026 | GTA VI: 13 anos de espera, bilhões em vendas e as lições por trás de um dos maiores lançamentos da história 🎮🚀 | [POST]() | <img src="./capas/capa25.png" width="100" height="60"/> | [🔗 Link do Artigo 25](https://www.linkedin.com/pulse/gta-vi-13-anos-de-espera-bilhões-em-vendas-e-lições-por-cgs-r6maf/?trackingId=TeBAhoqsRmqi%2BbAmuL8HCQ%3D%3D) |
 | 14/12/2026 | 🚀 O profissional que vale por um departamento inteiro: a ascensão do HI-C na era da Inteligência Artificial | [POST]() | <img src="./capas/capa26.png" width="100" height="60"/> | [🔗 Link do Artigo 26](https://www.linkedin.com/pulse/o-profissional-que-vale-por-um-departamento-inteiro-ascensão-cgs-q86lf/?trackingId=5AqGKmBkRh6ZO2NH9WYwag%3D%3D) |
 | 21/12/2026 | 🚀 CodeVerse.edu: de um projeto pessoal a um propósito para 2027 | [VIDEO](https://www.linkedin.com/posts/carlos-cgs_codeverse2026-carloscgs-codeverseedu-ugcPost-7540510774813782017-o7zQ/) |  <img src="./capas/capa27.png" width="100" height="60"/> | [🔗 Link do Artigo 27](https://www.linkedin.com/pulse/codeverseedu-de-um-projeto-pessoal-propósito-para-2027-cgs-gec1f/) |
-| 28/12/2026 | 🚀 CodeVerse2026: 28 artigos, muitos aprendizados e um novo começo | <img src="./capas/capa28.png" width="100" height="60"/> | [🔗 Link do Artigo 28](https://www.linkedin.com/pulse/codeverse2026-28-artigos-muitos-aprendizados-e-um-novo-cgs-zoiwf/) |
+| 28/12/2026 | 🚀 CodeVerse2026: 28 artigos, muitos aprendizados e um novo começo | [VIDEO]() | <img src="./capas/capa28.png" width="100" height="60"/> | [🔗 Link do Artigo 28](https://www.linkedin.com/pulse/codeverse2026-28-artigos-muitos-aprendizados-e-um-novo-cgs-zoiwf/) |
 
 ## 🧑‍💻 Para quem é este projeto?
 
